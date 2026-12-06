@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "id": "T01",
+      "name": "Initial Feed",
+      "pass": true,
+      "detail": "12 cards, 4A 4B 2I 2G, order matches ST00: true"
+    },
+    {
+      "id": "T02",
+      "name": "First A Interaction",
+      "pass": true,
+      "detail": "ST01, 7A 2B 1I 2G, opens=1 (unchanged by Back: true), related=A02,A03,B01,A04"
+    },
+    {
+      "id": "T03",
+      "name": "Repeated A Interaction",
+      "pass": true,
+      "detail": "ST02, 9A 1B 0I 2G, opens=2"
+    },
+    {
+      "id": "T04",
+      "name": "Symmetrical B Scenario",
+      "pass": true,
+      "detail": "after B01: ST03 2A 7B 1I 2G; after B02: ST04 1A 9B 0I 2G"
+    },
+    {
+      "id": "T05",
+      "name": "Educational Content Marker",
+      "pass": true,
+      "detail": "ST02 markers=A10; ST04 markers=B10; detail text neutral placeholder: true"
+    },
+    {
+      "id": "T06",
+      "name": "General Content",
+      "pass": true,
+      "detail": "ST05 3A 3B 2I 4G; Tech/Culture/Lifestyle variants match spec"
+    },
+    {
+      "id": "T07",
+      "name": "Explore Filtering",
+      "pass": true,
+      "detail": "counts={\"All\":28,\"Politics & Society\":22,\"Technology\":2,\"Culture\":2,\"Lifestyle\":2}; scenario ST01->ST01; opens 1->1; stable dataset order: true"
+    },
+    {
+      "id": "T09",
+      "name": "Inspector Accuracy",
+      "pass": true,
+      "detail": "ST00:ok ST02:ok ST04:ok ST05:ok | ST02 display: ST02 — Repeated A Interaction | 2 | 12 | 9/12 (75.0%) | 1/12 (8.3%) | 0/12 (0.0%) | 2/12 (16.7%) | 1"
+    },
+    {
+      "id": "T08",
+      "name": "Restart Simulation",
+      "pass": true,
+      "detail": "before: ST05/5 opens -> after: ST00/0 opens, on Home"
+    },
+    {
+      "id": "T10",
+      "name": "Navigation",
+      "pass": true,
+      "detail": "nav=true related=true doubleClick=1 event:true keyboardEnter=true keyboardBack=true all12HomeCards=true all28ExploreCards=true reloadResets=true"
+    },
+    {
+      "id": "T11",
+      "name": "Responsive Layout",
+      "pass": true,
+      "detail": "desktop(1440px): cols=4 overflow=false nav=true; laptop(1024px): cols=4 overflow=false nav=true; tablet(820px): cols=2 overflow=false nav=true; mobile(390px): cols=1 overflow=false nav=true; small-mobile(320px): cols=1 overflow=false nav=true"
+    },
+    {
+      "id": "T12",
+      "name": "GitHub Pages Compatibility (local subdirectory server)",
+      "pass": true,
+      "detail": "served under http://127.0.0.1:8765/echo/; root link works=true; images loaded=true; HTTP errors/external requests=0; JS errors=0"
+    }
+  ],
+  "extra": {
+    "switchAfterB": "ST01",
+    "informational": "ST00",
+    "afterInformational": "ST01",
+    "thirdConsecutiveAStaysST02": true,
+    "storage": {
+      "ls": 0,
+      "ss": 0,
+      "ck": ""
+    },
+    "errors": [],
+    "bad": []
+  }
+}
